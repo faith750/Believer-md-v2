@@ -1,0 +1,14 @@
+{
+  "name": "believer_md_whatsapp_bot",
+  "version": "2.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.24.0",
+    "node-fetch": "^3.3.2"
+  }
+}
